@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <!-- Exact sharp rectangular speech bubble outline with two horizontal bars and bottom-right tail -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M157,127 H866 V927 L661,746 H157 Z M214,185 V689 H680 L809,804 V185 Z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M341,348 H685 V407 H341 Z" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M341,486 H574 V544 H341 Z" />
+</vector>

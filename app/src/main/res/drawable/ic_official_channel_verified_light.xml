@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <!-- Exact circle and sharp-cornered checkmark matching user-provided Official Channel badge (light theme) -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M511.5,53 A458.5,458.5 0 1,1 511.5,970 A458.5,458.5 0 1,1 511.5,53 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M218,566 L256,528 L409.5,628.5 L742,301 L805,364 L410,753 Z" />
+</vector>

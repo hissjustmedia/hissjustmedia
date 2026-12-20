@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Go",
+  "description": "Azərbaycan dilində müasir Android dizaynlı YouTube Go mobil tətbiqi: NewPipe Extractor və Media3 ExoPlayer ilə videolar, Shorts, Musiqi, Ölkələr üzrə Trending və Axtarış.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

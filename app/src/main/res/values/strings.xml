@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">YouTube Go</string>
+    <string name="nav_home">Ana səhifə</string>
+    <string name="nav_shorts">Shorts</string>
+    <string name="nav_posts">Postlar</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_trending">Trenddə olan</string>
+    <string name="nav_you">Siz</string>
+    <string name="search_hint">Video, musiqi, kanal axtar...</string>
+    <string name="action_search">Axtarış</string>
+    <string name="action_retry">Yenidən cəhd et</string>
+    <string name="error_network">İnternet bağlantısı zəifdir və ya mövcud deyil.</string>
+    <string name="gpl_license_notice">Bu tətbiq GPL-3.0-or-later lisenziyalı NewPipe Extractor v0.27.1 kitabxanasından istifadə edir.</string>
+    <string name="playback_notification_channel">Arxa fonda oynatma</string>
+    <string name="explore_title">Kəşf et</string>
+    <string name="google_sign_in_cta">Google hesabı ilə daxil ol</string>
+    <string name="google_sign_in_browser_title">Google Hesabı Girişi</string>
+    <string name="action_back">Geri</string>
+    <string name="action_close">Bağla</string>
+</resources>

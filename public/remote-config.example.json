@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 2,
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "ttlSeconds": 300,
+  "compatibility": {
+    "minAppVersionCode": 1,
+    "maxAppVersionCode": null,
+    "minSupportedSchemaVersion": 1,
+    "legacyFallbackNote": "Bütün köhnə versiyalarla tam uyğundur"
+  },
+  "apkUpdate": {
+    "latestVersionCode": 1,
+    "latestVersionName": "1.0",
+    "minSupportedVersionCode": 1,
+    "forceUpdate": false,
+    "title": "Yeni APK versiyası mövcuddur",
+    "message": "Yeni native funksiyalar üçün rəsmi tətbiq yeniləməsini quraşdırın.",
+    "officialUpdateUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.mango",
+    "releaseNotes": ""
+  },
+  "theme": {
+    "useServerThemeColors": true,
+    "primaryColorHex": "#FF2D55",
+    "secondaryColorHex": "#38BDF8",
+    "tertiaryColorHex": "#2DD4BF",
+    "darkBackgroundTopHex": "#0A0D16",
+    "darkBackgroundBottomHex": "#06080D",
+    "lightBackgroundTopHex": "#F4F7FC",
+    "lightBackgroundBottomHex": "#E7EDF8",
+    "ambientGlowPrimaryHex": "#38FF2D55",
+    "ambientGlowSecondaryHex": "#2838BDF8",
+    "cardCornerRadiusDp": 22.0,
+    "glassSurfaceAlphaScale": 1.0,
+    "compactDensity": false
+  },
+  "navigation": {
+    "bottomTabs": [
+      { "id": "home", "label": "", "enabled": true, "order": 0 },
+      { "id": "shorts", "label": "", "enabled": true, "order": 1 },
+      { "id": "posts", "label": "", "enabled": true, "order": 2 },
+      { "id": "you", "label": "", "enabled": true, "order": 3 }
+    ],
+    "exploreMenuItems": [
+      {
+        "id": "TRENDING",
+        "label": "Trending",
+        "enabled": true,
+        "order": 0,
+        "iconName": "trending",
+        "action": { "type": "route", "target": "trending" }
+      },
+      {
+        "id": "CHARTS",
+        "label": "Charts",
+        "enabled": true,
+        "order": 1,
+        "iconName": "charts",
+        "badgeText": "TOP 100",
+        "action": { "type": "route", "target": "global_chart" }
+      },
+      {
+        "id": "MUSIC",
+        "label": "Music",
+        "enabled": true,
+        "order": 2,
+        "iconName": "music",
+        "action": { "type": "route", "target": "music" }
+      },
+      {
+        "id": "HYPE",
+        "label": "Hype",
+        "enabled": false,
+        "order": 3,
+        "iconName": "hype",
+        "action": { "type": "trending", "target": "NOW" }
+      },
+      {
+        "id": "FILMS",
+        "label": "Films",
+        "enabled": false,
+        "order": 4,
+        "iconName": "films",
+        "action": { "type": "trending", "target": "MOVIES" }
+      },
+      {
+        "id": "LIVE",
+        "label": "Live",
+        "enabled": false,
+        "order": 5,
+        "iconName": "live",
+        "action": { "type": "search", "target": "live stream" }
+      },
+      {
+        "id": "GAMING",
+        "label": "Gaming",
+        "enabled": false,
+        "order": 6,
+        "iconName": "gaming",
+        "action": { "type": "trending", "target": "GAMES" }
+      },
+      {
+        "id": "SPORTS",
+        "label": "Sports",
+        "enabled": false,
+        "order": 7,
+        "iconName": "sports",
+        "action": { "type": "search", "target": "sports highlights" }
+      },
+      {
+        "id": "NEWS",
+        "label": "News",
+        "enabled": false,
+        "order": 8,
+        "iconName": "news",
+        "action": { "type": "search", "target": "world news" }
+      },
+      {
+        "id": "PODCAST",
+        "label": "Podcast",
+        "enabled": false,
+        "order": 9,
+        "iconName": "podcast",
+        "action": { "type": "search", "target": "podcast" }
+      }
+    ],
+    "homeFilters": [
+      { "id": "ALL", "label": "", "enabled": true, "order": 0 },
+      { "id": "VIDEOS", "label": "", "enabled": true, "order": 1 },
+      { "id": "MIXES", "label": "", "enabled": true, "order": 2 },
+      { "id": "PLAYLISTS", "label": "", "enabled": true, "order": 3 },
+      { "id": "PODCASTS", "label": "", "enabled": true, "order": 4 },
+      { "id": "RELEASES", "label": "", "enabled": true, "order": 5 },
+      { "id": "POSTS", "label": "", "enabled": true, "order": 6 },
+      { "id": "LIVE", "label": "", "enabled": true, "order": 7 }
+    ],
+    "defaultHomeFilterId": "ALL"
+  },
+  "sections": {
+    "homeBanners": [
+      {
+        "id": "welcome_remote_v2",
+        "placement": "home_top",
+        "title": "Top 100 Musiqi Çartları Aktivdir",
+        "subtitle": "Dünya üzrə ən populyar musiqiləri APK yeniləmədən kəşf edin.",
+        "badgeText": "YENİ",
+        "iconName": "charts",
+        "accentColorHex": "#38BDF8",
+        "visible": true,
+        "order": 0,
+        "dismissible": true,
+        "action": { "type": "route", "target": "global_chart" },
+        "actionLabel": "Çartları aç"
+      }
+    ],
+    "youBanners": [],
+    "showShortsShelf": true,
+    "shortsShelfMaxItems": 2,
+    "shortsShelfInsertIndex": 1,
+    "showInfoNotices": true,
+    "showYouHeroCard": true,
+    "youHeroTitleOverride": null,
+    "youHeroSubtitleOverride": null,
+    "showYouDownloadsCard": true
+  },
+  "buttons": {
+    "showHeaderCastButton": true,
+    "showHeaderNotificationsButton": true,
+    "showHeaderSearchButton": true,
+    "searchHintOverride": null,
+    "showPlayerDownloadButton": true,
+    "showPlayerShareButton": true,
+    "showPlayerCommentsSection": true,
+    "showPlayerRelatedVideos": true,
+    "homeQuickActions": [
+      {
+        "id": "quick_trending",
+        "label": "Trendlər",
+        "iconName": "trending",
+        "isAccent": true,
+        "visible": true,
+        "order": 0,
+        "action": { "type": "route", "target": "trending" }
+      },
+      {
+        "id": "quick_music",
+        "label": "Musiqi",
+        "iconName": "music",
+        "isAccent": false,
+        "visible": true,
+        "order": 1,
+        "action": { "type": "route", "target": "music" }
+      }
+    ]
+  },
+  "features": {
+    "shortsEnabled": true,
+    "postsEnabled": true,
+    "musicHubEnabled": true,
+    "trendingEnabled": true,
+    "downloadsEnabled": true,
+    "globalMusicChartEnabled": true,
+    "deepLinksEnabled": true
+  },
+  "parameters": {
+    "feedPageSize": 24,
+    "configRefreshIntervalMinutes": 15,
+    "networkTimeoutSeconds": 12,
+    "enableDataSaverMode": false,
+    "defaultQualityOverride": null,
+    "shortsAutoPlayDefault": true,
+    "maxConcurrentDownloads": 2
+  },
+  "versionOverrides": [
+    {
+      "minVersionCode": 1,
+      "maxVersionCode": 1,
+      "description": "v1.0 üçün tam uyğunluq profili"
+    }
+  ]
+}

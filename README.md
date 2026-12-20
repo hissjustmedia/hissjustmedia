@@ -1,11 +1,14 @@
-<div align="center">
+# YouTube Go (Android)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Azərbaycan dilində müasir Android dizaynlı YouTube Go mobil tətbiqi: NewPipe Extractor və Media3 ExoPlayer ilə videolar, Shorts, Musiqi, Ölkələr üzrə Trending və Axtarış.
 
-  <h1>Built with AI Studio</h2>
+## 📥 Son APK Yüklə
+Ən son hazır APK faylını birbaşa repozitoriyadan əldə edin:
+👉 **[YouTube-Go-latest.apk vasitəsilə yüklə](src/YouTube-Go-latest.apk)**
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## 🚀 Əsas Xüsusiyyətlər
+- 📱 Material 3 və Liquid Glass dizayn sistemi
+- 🎥 YouTube və NewPipe vasitəsilə video, musiqi və Shorts izləmə
+- 🔍 Axtarış, trendlər, çartlar və musiqi qovluğu
+- ⚙️ Tətbiq dili, məkan, görünüş rejimi və avtomatik video keyfiyyəti tənzimləmələri
+- 🔄 GitHub Actions vasitəsilə avtomatik APK build və yenilənmə sistemi

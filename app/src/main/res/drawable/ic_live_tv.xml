@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- V-shaped top antennas meeting at center of TV top bar -->
+    <path
+        android:pathData="M36.5,9 L50,22.5 L63.5,9"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Top rounded TV frame bracket with open middle gap -->
+    <path
+        android:pathData="M12.5,33.5 L12.5,31 Q12.5,22.5 22,22.5 L78,22.5 Q87.5,22.5 87.5,31 L87.5,33.5"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom rounded TV frame bracket with open middle gap -->
+    <path
+        android:pathData="M12.5,79.5 L12.5,82 Q12.5,90.5 22,90.5 L78,90.5 Q87.5,90.5 87.5,82 L87.5,79.5"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bold geometric "L" -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7.5,42.5 H12.4 V65.8 H27.5 V70.5 H7.5 Z" />
+
+    <!-- Bold geometric "I" -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M33.2,42.5 H38.2 V70.5 H33.2 Z" />
+
+    <!-- Bold geometric "V" -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M43.0,42.5 H48.2 L55.5,63.2 L62.8,42.5 H68.0 L58.2,70.5 H52.8 Z" />
+
+    <!-- Bold geometric "E" -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M72.5,42.5 H92.5 V47.2 H77.4 V54.0 H91.2 V58.6 H77.4 V65.8 H92.5 V70.5 H72.5 Z" />
+</vector>

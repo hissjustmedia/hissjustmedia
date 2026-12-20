@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="680"
+    android:viewportHeight="680">
+    <!-- Exact outlined rectangle with play triangle and two stacked top horizontal bars -->
+    <group
+        android:translateX="-171.5"
+        android:translateY="-141.5">
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M390,232 H634 V257 H390 Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M301,306 H723 V331 H301 Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:fillType="evenOdd"
+            android:pathData="M229,379 H795 V732 H229 Z M254,405 V707 H770 V405 Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M459,467 L459,644 L593,555.5 Z" />
+    </group>
+</vector>

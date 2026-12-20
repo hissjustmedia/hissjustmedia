@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Clean 3-row filter sliders icon matching YouTube Live Chat header -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M4,6.5 L12.5,6.5 M16.5,6.5 L20,6.5 M14.5,4.5 L14.5,8.5 M4,12 L6.5,12 M10.5,12 L20,12 M8.5,10 L8.5,14 M4,17.5 L14.5,17.5 M18.5,17.5 L20,17.5 M16.5,15.5 L16.5,19.5" />
+</vector>
